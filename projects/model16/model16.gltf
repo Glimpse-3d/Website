@@ -1,83 +1,190 @@
 {
 	"asset":{
-		"generator":"Khronos glTF Blender I/O v4.3.47",
+		"generator":"Khronos glTF Blender I/O v4.5.49",
 		"version":"2.0"
 	},
 	"extensionsUsed":[
 		"KHR_draco_mesh_compression",
-		"KHR_texture_transform"
+		"KHR_materials_clearcoat",
+		"KHR_materials_specular",
+		"KHR_materials_ior",
+		"KHR_texture_transform",
+		"KHR_materials_variants"
 	],
 	"extensionsRequired":[
 		"KHR_draco_mesh_compression",
 		"KHR_texture_transform"
 	],
+	"extensions":{
+		"KHR_materials_variants":{
+			"variants":[
+				{
+					"name":"Rosewood Matt"
+				},
+				{
+					"name":"Magnolia Matt Lacquer"
+				}
+			]
+		}
+	},
 	"scene":0,
 	"scenes":[
 		{
 			"name":"Scene",
 			"nodes":[
 				0,
-				1
+				1,
+				2
 			]
 		}
 	],
 	"nodes":[
 		{
 			"mesh":0,
-			"name":"Mesh3 Group2 Beige_Armchair__1_2 Model",
+			"name":"Mesh8 Group9 Group1 skp4477_1 Model",
 			"rotation":[
 				0.7071068286895752,
 				0,
 				0,
 				0.7071068286895752
+			],
+			"scale":[
+				0.9435814619064331,
+				1.0346581935882568,
+				1.0991154909133911
+			],
+			"translation":[
+				0,
+				-0.024122152477502823,
+				0
 			]
 		},
 		{
 			"mesh":1,
-			"name":"Mesh4 Beige_Armchair___f8636701_1 Beige_Armchair__1_2 Model",
+			"name":"Mesh5 Group6 Group1 skp4477_1 Model",
 			"rotation":[
 				0.7071068286895752,
 				0,
 				0,
 				0.7071068286895752
+			],
+			"scale":[
+				0.9435814619064331,
+				1.0346581935882568,
+				1.0991154909133911
+			],
+			"translation":[
+				0,
+				-0.024122152477502823,
+				0
+			]
+		},
+		{
+			"mesh":2,
+			"name":"Mesh18 Group19 Group1 skp4477_1 Model",
+			"rotation":[
+				0.7071068286895752,
+				0,
+				0,
+				0.7071068286895752
+			],
+			"scale":[
+				0.9651156663894653,
+				1.0303819179534912,
+				1.0236332416534424
+			],
+			"translation":[
+				0,
+				-0.01260010339319706,
+				0
 			]
 		}
 	],
 	"materials":[
 		{
 			"doubleSided":true,
-			"name":"lacquered_cherry_wood",
+			"name":"Tecido",
 			"normalTexture":{
+				"extensions":{
+					"KHR_texture_transform":{
+						"offset":[
+							0,
+							-1
+						],
+						"scale":[
+							2,
+							2
+						]
+					}
+				},
 				"index":0
 			},
 			"pbrMetallicRoughness":{
 				"baseColorTexture":{
-					"index":1
+					"index":1,
+					"texCoord":1
 				},
 				"metallicFactor":0,
 				"metallicRoughnessTexture":{
+					"extensions":{
+						"KHR_texture_transform":{
+							"offset":[
+								0,
+								-1
+							],
+							"scale":[
+								2,
+								2
+							]
+						}
+					},
 					"index":2
 				}
 			}
 		},
 		{
 			"doubleSided":true,
-			"name":"Material.001",
+			"extensions":{
+				"KHR_materials_clearcoat":{
+					"clearcoatRoughnessFactor":0.1727272868156433
+				},
+				"KHR_materials_specular":{
+					"specularFactor":0.5
+				},
+				"KHR_materials_ior":{
+					"ior":1.4500000476837158
+				}
+			},
+			"name":"Matt white",
+			"pbrMetallicRoughness":{
+				"baseColorFactor":[
+					0.699999988079071,
+					0.6089999079704285,
+					0.5249999761581421,
+					1
+				],
+				"metallicFactor":0,
+				"roughnessFactor":0.699999988079071
+			}
+		},
+		{
+			"doubleSided":true,
+			"name":"wood",
 			"normalTexture":{
 				"extensions":{
 					"KHR_texture_transform":{
 						"offset":[
 							0,
-							-9
+							-1
 						],
 						"scale":[
-							10,
-							10
+							2,
+							2
 						]
 					}
 				},
 				"index":3,
-				"scale":0.30000001192092896
+				"scale":0
 			},
 			"pbrMetallicRoughness":{
 				"baseColorTexture":{
@@ -85,69 +192,67 @@
 						"KHR_texture_transform":{
 							"offset":[
 								0,
-								-9
+								-1
 							],
 							"scale":[
-								10,
-								10
+								2,
+								2
 							]
 						}
 					},
 					"index":4
 				},
 				"metallicFactor":0,
-				"metallicRoughnessTexture":{
-					"extensions":{
-						"KHR_texture_transform":{
-							"offset":[
-								0,
-								-9
-							],
-							"scale":[
-								10,
-								10
-							]
-						}
-					},
-					"index":5
-				}
+				"roughnessFactor":0.5
 			}
 		}
 	],
 	"meshes":[
 		{
-			"name":"Mesh3 Group2 Beige_Armchair__1_2 Model",
+			"name":"Mesh8 Group9 Group1 skp4477_1 Model",
 			"primitives":[
 				{
 					"attributes":{
 						"POSITION":0,
 						"NORMAL":1,
-						"TEXCOORD_0":2
+						"TEXCOORD_0":2,
+						"TEXCOORD_1":3
 					},
 					"extensions":{
+						"KHR_materials_variants":{
+							"mappings":[
+								{
+									"material":0,
+									"variants":[
+										0
+									]
+								}
+							]
+						},
 						"KHR_draco_mesh_compression":{
 							"bufferView":0,
 							"attributes":{
 								"POSITION":0,
 								"NORMAL":1,
-								"TEXCOORD_0":2
+								"TEXCOORD_0":2,
+								"TEXCOORD_1":3
 							}
 						}
 					},
-					"indices":3,
+					"indices":4,
 					"material":0,
 					"mode":4
 				}
 			]
 		},
 		{
-			"name":"Mesh4 Beige_Armchair___f8636701_1 Beige_Armchair__1_2 Model",
+			"name":"Mesh5 Group6 Group1 skp4477_1 Model",
 			"primitives":[
 				{
 					"attributes":{
-						"POSITION":4,
-						"NORMAL":5,
-						"TEXCOORD_0":6
+						"POSITION":5,
+						"NORMAL":6,
+						"TEXCOORD_0":7
 					},
 					"extensions":{
 						"KHR_draco_mesh_compression":{
@@ -159,7 +264,53 @@
 							}
 						}
 					},
-					"indices":7,
+					"indices":8,
+					"mode":4
+				}
+			]
+		},
+		{
+			"name":"Mesh18 Group19 Group1 skp4477_1 Model",
+			"primitives":[
+				{
+					"attributes":{
+						"POSITION":9,
+						"NORMAL":10,
+						"TEXCOORD_0":11,
+						"COLOR_0":12,
+						"COLOR_1":13,
+						"COLOR_2":14
+					},
+					"extensions":{
+						"KHR_materials_variants":{
+							"mappings":[
+								{
+									"material":1,
+									"variants":[
+										1
+									]
+								},
+								{
+									"material":2,
+									"variants":[
+										0
+									]
+								}
+							]
+						},
+						"KHR_draco_mesh_compression":{
+							"bufferView":2,
+							"attributes":{
+								"POSITION":0,
+								"NORMAL":1,
+								"TEXCOORD_0":2,
+								"COLOR_0":3,
+								"COLOR_1":4,
+								"COLOR_2":5
+							}
+						}
+					},
+					"indices":15,
 					"material":1,
 					"mode":4
 				}
@@ -186,116 +337,165 @@
 		{
 			"sampler":0,
 			"source":4
-		},
-		{
-			"sampler":0,
-			"source":5
 		}
 	],
 	"images":[
 		{
-			"mimeType":"image/png",
-			"name":"lacquered_cherry_wood_nor_gl",
-			"uri":"textures/lacquered_cherry_wood_nor_gl.png"
+			"mimeType":"image/jpeg",
+			"name":"carlo_fabric_normal_opengl",
+			"uri":"textures/carlo_fabric_normal_opengl.jpg"
 		},
 		{
 			"mimeType":"image/jpeg",
-			"name":"lacquered_cherry_wood_diff_1k",
-			"uri":"textures/lacquered_cherry_wood_diff_1k.jpg"
+			"name":"tecido 4k",
+			"uri":"textures/tecido%204k.jpg"
 		},
 		{
-			"mimeType":"image/png",
-			"name":"lacquered_cherry_wood_rough",
-			"uri":"textures/lacquered_cherry_wood_rough.png"
+			"mimeType":"image/jpeg",
+			"name":"carlo_fabric_roughness",
+			"uri":"textures/carlo_fabric_roughness.jpg"
 		},
 		{
-			"mimeType":"image/png",
-			"name":"ivory_crinkle_normal_opengl",
-			"uri":"textures/ivory_crinkle_normal_opengl.png"
+			"mimeType":"image/jpeg",
+			"name":"wood_table_001_nor_gl_1k",
+			"uri":"textures/wood_table_001_nor_gl_1k.jpg"
 		},
 		{
-			"mimeType":"image/png",
-			"name":"ivory_crinkle_basecolor",
-			"uri":"textures/ivory_crinkle_basecolor.png"
-		},
-		{
-			"mimeType":"image/png",
-			"name":"ivory_crinkle_roughness",
-			"uri":"textures/ivory_crinkle_roughness.png"
+			"mimeType":"image/jpeg",
+			"name":"wood_table_001_diff_1k",
+			"uri":"textures/wood_table_001_diff_1k.jpg"
 		}
 	],
 	"accessors":[
 		{
 			"componentType":5126,
-			"count":3220,
+			"count":3399,
 			"max":[
-				0.2631300091743469,
-				0.5979440212249756,
-				-0.0019822600297629833
+				0.459102988243103,
+				0.5574019551277161,
+				-0.02193392813205719
 			],
 			"min":[
-				0.023613499477505684,
-				-0.5979440212249756,
-				-0.23885299265384674
+				-0.537136971950531,
+				-0.5510689616203308,
+				-0.7493869662284851
 			],
 			"type":"VEC3"
 		},
 		{
 			"componentType":5126,
-			"count":3220,
+			"count":3399,
 			"type":"VEC3"
 		},
 		{
 			"componentType":5126,
-			"count":3220,
+			"count":3399,
+			"type":"VEC2"
+		},
+		{
+			"componentType":5126,
+			"count":3399,
 			"type":"VEC2"
 		},
 		{
 			"componentType":5123,
-			"count":4968,
+			"count":15699,
 			"type":"SCALAR"
 		},
 		{
 			"componentType":5126,
-			"count":3321,
+			"count":4,
 			"max":[
-				0.5308060050010681,
-				0.5898574590682983,
-				-0.000821002060547471
+				-0.13541799783706665,
+				0.0341997891664505,
+				-0.02194649912416935
 			],
 			"min":[
-				-0.5312181115150452,
-				-0.5898574590682983,
-				-0.799297034740448
+				-0.13681000471115112,
+				-0.0278657004237175,
+				-0.02218089997768402
 			],
 			"type":"VEC3"
 		},
 		{
 			"componentType":5126,
-			"count":3321,
+			"count":4,
 			"type":"VEC3"
 		},
 		{
 			"componentType":5126,
-			"count":3321,
+			"count":4,
 			"type":"VEC2"
 		},
 		{
 			"componentType":5123,
-			"count":14436,
+			"count":6,
+			"type":"SCALAR"
+		},
+		{
+			"componentType":5126,
+			"count":864,
+			"max":[
+				0.20759400725364685,
+				0.5649999976158142,
+				-0.0120083037763834
+			],
+			"min":[
+				-0.01745549961924553,
+				-0.5586680173873901,
+				-0.22447599470615387
+			],
+			"type":"VEC3"
+		},
+		{
+			"componentType":5126,
+			"count":864,
+			"type":"VEC3"
+		},
+		{
+			"componentType":5126,
+			"count":864,
+			"type":"VEC2"
+		},
+		{
+			"componentType":5121,
+			"count":864,
+			"normalized":true,
+			"type":"VEC4"
+		},
+		{
+			"componentType":5123,
+			"count":864,
+			"normalized":true,
+			"type":"VEC4"
+		},
+		{
+			"componentType":5123,
+			"count":864,
+			"normalized":true,
+			"type":"VEC4"
+		},
+		{
+			"componentType":5123,
+			"count":4830,
 			"type":"SCALAR"
 		}
 	],
 	"bufferViews":[
 		{
 			"buffer":0,
-			"byteLength":21804,
+			"byteLength":36830,
 			"byteOffset":0
 		},
 		{
 			"buffer":0,
-			"byteLength":29799,
-			"byteOffset":21804
+			"byteLength":189,
+			"byteOffset":36832
+		},
+		{
+			"buffer":0,
+			"byteLength":11338,
+			"byteOffset":37024
 		}
 	],
 	"samplers":[
@@ -306,7 +506,7 @@
 	],
 	"buffers":[
 		{
-			"byteLength":51604,
+			"byteLength":48364,
 			"uri":"model16.bin"
 		}
 	]

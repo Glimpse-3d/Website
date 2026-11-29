@@ -1715,8 +1715,6 @@ text-align: center;
 font-size: 0.72rem;
 color: var(--text-dim);
 font-weight: 500;
-padding-top: 0.75rem;
-border-top: 1px solid var(--border);
 }
 
 @media (min-width: 768px) {

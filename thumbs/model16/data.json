@@ -1,0 +1,63 @@
+{
+  "title": "CARLO CHAIR",
+  "name": "CARLO ARMCHAIR",
+  "designer": "Munna",
+  "location": "Timeless sculptural elegance",
+  "modelSrc": "model16.gltf",
+  "environmentImage": "model16.hdr",
+  "cameraOrbit": "90deg 85deg 3.5m",
+  "min-camera-orbit": "-720deg 50deg 1.5m",
+  "max-camera-orbit": "720deg 90deg 3.5m",
+  "min-field-of-view": "30deg",
+  "max-field-of-view": "30deg",
+  "disable-zoom": false,
+  "disable-pan": false,
+  "backgroundTopColor": "#332922",
+  "previewImage": "/IMG/preview.mov",
+  "galleryImages": [
+    {
+      "src": "1.jpg",
+      "caption": "Photography"
+    },
+    {
+      "src": "2.jpg",
+      "caption": "Photography"
+    },
+    {
+      "src": "3.jpg",
+      "caption": "Photography"
+    }
+  ],
+  "hotspots": [
+    {
+    "id": "DIMENSIONS",
+    "position": "0.43m 0.1m 0.30m",
+    "image": "../../ruler.png",
+    "action": "ToggleDimensions"
+    },
+    {
+      "id": "VARIANTS",
+      "position": "0.15m 0.1m 0.55m",
+      "image": "../../brush.png",
+      "action": "ChangeMaterials",
+      "materialGroup": "bola",
+      "initialName": "Magnolia Matt Lacquer"
+    }
+  ],
+  "materials": { 
+    "bola": { 
+      "type": "variant",  
+      "initialName": "Magnolia Matt Lacquer", 
+      "variants": [
+        {
+          "name": "Magnolia Matt Lacquer",
+          "thumbnail": "textures/thumb_magnolia_matt_lacquer.jpg"
+        },
+        {
+          "name": "Rosewood Matt",
+          "thumbnail": "textures/thumb_rosewood_matt.jpg"
+        }
+      ]
+    }
+  }
+}
